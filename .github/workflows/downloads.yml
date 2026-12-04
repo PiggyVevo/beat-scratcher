@@ -1,0 +1,30 @@
+name: Refresh download counts
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read release counts
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api "repos/${GITHUB_REPOSITORY}/releases?per_page=50" > releases.json
+          jq '[.[] | {tag: .tag_name, published: .published_at, downloads: (([.assets[].download_count] | add) // 0)}] | {updated: (now | todate), total: (([.[].downloads] | add) // 0), releases: .}' releases.json > downloads.json
+          rm releases.json
+      - name: Commit if changed
+        run: |
+          if git diff --quiet downloads.json; then exit 0; fi
+          git config user.name "beat-scratcher-bot"
+          git config user.email "actions@github.com"
+          git add downloads.json
+          git commit -m "Refresh download counts"
+          git push

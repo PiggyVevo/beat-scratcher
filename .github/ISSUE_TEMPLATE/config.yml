@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Download Beat Scratcher
+    url: https://github.com/PiggyVevo/beat-scratcher/releases/latest
+    about: Get the current beta for macOS, Windows or Linux.
+  - name: Sound library
+    url: https://github.com/PiggyVevo/beat-scratcher-assets
+    about: SoundFont banks and optional AI models.
