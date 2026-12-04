@@ -2,7 +2,9 @@
 
 Free music production software for macOS, Windows and Linux.
 
-**[Download the latest version](https://github.com/PiggyVevo/beat-scratcher/releases/latest)** · [Report an issue](https://github.com/PiggyVevo/beat-scratcher/issues)
+[**beat-scratcher.netlify.app**](https://beat-scratcher.netlify.app/) · **[Download the latest version](https://github.com/PiggyVevo/beat-scratcher/releases/latest)** · [Report an issue](https://github.com/PiggyVevo/beat-scratcher/issues)
+
+![Beat Scratcher arrangement view](assets/daw-in-action.png)
 
 Beat Scratcher is a complete music production workspace: record, arrange,
 sound design, mix and export. It runs as a native desktop app and supports
