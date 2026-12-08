@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T15:17:29Z",
-  "total": 41,
+  "updated": "2026-12-08T15:28:59Z",
+  "total": 54,
   "releases": [
     {
       "tag": "v0.2.0-beta.1",
@@ -13,9 +13,14 @@
       "downloads": 0
     },
     {
+      "tag": "v0.2.0-beta.3",
+      "published": "2026-12-07T23:37:23Z",
+      "downloads": 3
+    },
+    {
       "tag": "v0.2.0-beta.2",
       "published": "2026-12-06T14:46:32Z",
-      "downloads": 6
+      "downloads": 16
     },
     {
       "tag": "v0.2.0-beta.1",
