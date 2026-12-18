@@ -1,14 +1,14 @@
 # Beat Scratcher
 
-Free music production software for macOS, Windows and Linux.
+A free DAW for macOS, Windows and Linux.
 
 [**https://beatscratcher.app/**](https://beatscratcher.app/) · **[Download the latest version](https://github.com/PiggyVevo/beat-scratcher/releases/latest)** · [Report an issue](https://github.com/PiggyVevo/beat-scratcher/issues)
 
 ![Beat Scratcher arrangement view](assets/daw-in-action.png)
 
-Beat Scratcher is a complete music production workspace: record, arrange,
-sound design, mix and export. It runs as a native desktop app and supports
-VST3 and CLAP plugins in a sandboxed process.
+Beat Scratcher is a a full DAW that I made where you can record, arrange,
+sound design, mix and export your songs easily. It runs as a native desktop app and supports
+VST3 and CLAP plugins, plus it comes along with some neat tools like stem splitting and such.
 
 ## Download
 
@@ -18,9 +18,9 @@ VST3 and CLAP plugins in a sandboxed process.
 | Windows | `.exe` installer | Windows 10/11, 64-bit |
 | Linux | `.AppImage` / `.deb` | glibc 2.35+, WebKitGTK 4.1 |
 
-The app download is small. On first launch, choose **Lite** or **Full** to
+The app download is pretty small, and on the first download you can choose **Lite** or **Full** to
 download the SoundFont library, and optionally the AI models. Nothing is
-bundled in the installer, so updates never touch your instruments.
+bundled in the installer, and you can manually drag or remove .sf2 files in your ```assets``` folder if you wish.
 
 ### This is an unsigned beta
 
