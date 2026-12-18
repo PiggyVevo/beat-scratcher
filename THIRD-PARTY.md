@@ -1,8 +1,7 @@
 # Third-party notices
 
 Beat Scratcher is freeware and ships a small number of third-party
-components. Everything else — the engine, the editor, the plugin host — is
-first-party code.
+components. The engine, the editor, the plugin host are all mine code.
 
 ## FFmpeg (audio export)
 
@@ -40,7 +39,7 @@ part of this repository or the installer.
 
 ## MuScriptor (audio transcription)
 
-The optional Audio → MIDI models are an ONNX conversion of **MuScriptor** by
+The optional Audio/MIDI models are an ONNX conversion of **MuScriptor** by
 Mirelo and Kyutai (with IRCAM), released under **CC BY-NC 4.0 — non-commercial
 use only**, plus the upstream specific conditions of use. Users must have the
 rights to the audio they transcribe.
@@ -59,7 +58,7 @@ The instrument banks and the optional ONNX models are **not** part of the
 app and are not covered by this license. They are downloaded separately from
 [beat-scratcher-assets](https://github.com/PiggyVevo/beat-scratcher-assets)
 and each bank keeps the license of its original author. If you redistribute
-a bank, check its terms first.
+a bank, check its terms first please so you get into legal trouble.
 
 ## ONNX Runtime
 
