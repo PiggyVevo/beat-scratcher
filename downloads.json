@@ -1,36 +1,5 @@
 {
-  "updated": "2026-12-17T10:57:04Z",
-  "total": 51,
-  "releases": [
-    {
-      "tag": "v0.2.0-beta.1",
-      "published": null,
-      "downloads": 0
-    },
-    {
-      "tag": "v0.2.0-beta.1",
-      "published": null,
-      "downloads": 0
-    },
-    {
-      "tag": "v0.2.0-beta.4",
-      "published": "2026-12-10T21:05:28Z",
-      "downloads": 0
-    },
-    {
-      "tag": "v0.2.0-beta.3",
-      "published": "2026-12-07T23:37:23Z",
-      "downloads": 0
-    },
-    {
-      "tag": "v0.2.0-beta.2",
-      "published": "2026-12-06T14:46:32Z",
-      "downloads": 16
-    },
-    {
-      "tag": "v0.2.0-beta.1",
-      "published": "2026-12-04T12:40:25Z",
-      "downloads": 35
-    }
-  ]
+  "updated": "",
+  "total": 0,
+  "releases": []
 }

@@ -24,6 +24,35 @@ licensed under the **LGPL v2.1**.
 - Source: <https://lame.sourceforge.io/>
 - License: <https://lame.sourceforge.io/license.txt>
 
+## DeepFilterNet (voice cleanup)
+
+Clean Voice is an offline noise suppressor built on **DeepFilterNet**, by
+Hendrik Schröter and the DeepFilterNet contributors. The Rust crate is
+vendored at `vendor/deepfilternet/libDF` and is licensed under **MIT or
+Apache-2.0**; both texts ship next to it. Inference runs through tract, a
+pure-Rust engine, so no ONNX Runtime is bundled for this feature.
+
+- Source: <https://github.com/Rikorose/DeepFilterNet>
+- License: MIT / Apache-2.0
+
+The DeepFilterNet3 weights are downloaded separately by the app and are not
+part of this repository or the installer.
+
+## MuScriptor (audio transcription)
+
+The optional Audio → MIDI models are an ONNX conversion of **MuScriptor** by
+Mirelo and Kyutai (with IRCAM), released under **CC BY-NC 4.0 — non-commercial
+use only**, plus the upstream specific conditions of use. Users must have the
+rights to the audio they transcribe.
+
+- Paper: <https://arxiv.org/abs/2607.08168>
+- Code: <https://github.com/muscriptor/muscriptor> (MIT)
+- ONNX conversion: <https://huggingface.co/fpp-ableton/muscriptor-onnx>
+- Model page: <https://huggingface.co/MuScriptor/muscriptor-medium>
+
+The weights are downloaded separately by the app and are not part of this
+repository or the installer.
+
 ## SoundFont banks and AI models
 
 The instrument banks and the optional ONNX models are **not** part of the
