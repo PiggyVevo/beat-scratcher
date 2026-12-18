@@ -2,7 +2,7 @@
 
 Free music production software for macOS, Windows and Linux.
 
-[**https://www.beatscratcher.workers.dev/**](https://www.beatscratcher.workers.dev/) · **[Download the latest version](https://github.com/PiggyVevo/beat-scratcher/releases/latest)** · [Report an issue](https://github.com/PiggyVevo/beat-scratcher/issues)
+[**https://beatscratcher.app/**](https://beatscratcher.app/) · **[Download the latest version](https://github.com/PiggyVevo/beat-scratcher/releases/latest)** · [Report an issue](https://github.com/PiggyVevo/beat-scratcher/issues)
 
 ![Beat Scratcher arrangement view](assets/daw-in-action.png)
 
