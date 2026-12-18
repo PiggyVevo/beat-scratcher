@@ -18,7 +18,7 @@ VST3 and CLAP plugins, plus it comes along with some neat tools like stem splitt
 | Windows | `.exe` installer | Windows 10/11, 64-bit |
 | Linux | `.AppImage` / `.deb` | glibc 2.35+, WebKitGTK 4.1 |
 
-The app download is pretty small, and on the first download you can choose **Lite** or **Full** to
+The app download is tiny, 57-120mb I'm pretty sure, and on the first download you can choose **Lite** or **Full** to
 download the SoundFont library, and optionally the AI models. Nothing is
 bundled in the installer, and you can manually drag or remove .sf2 files in your ```assets``` folder if you wish.
 
