@@ -25,19 +25,17 @@ bundled in the installer, and you can manually drag or remove .sf2 files in your
 ### This is an unsigned beta
 
 macOS: right-click the app and choose **Open**, or allow it in System
-Settings ```Privacy & Security```.
-Windows: on the SmartScreen prompt click **More info** and **Run anyway**.
-I will get these things signed in the future
-but right now I'm broke :( and can't pay for apple developer ID which is like 99$ a year 
-or something like that.
+Settings → Privacy & Security.
+Windows: on the SmartScreen prompt choose **More info** → **Run anyway**.
+Code signing is planned; the beta is free and unsigned.
 
 ## Sound library
 
-The banks and models are in the public
+The banks and models live in the public
 [beat-scratcher-assets](https://github.com/PiggyVevo/beat-scratcher-assets)
 repo. The app downloads them with checksum verification and resumes after a
 dropped connection. You can also drop your own `.sf2` files into the
-SoundFonts folder from Settings/Libraries.
+SoundFonts folder from Settings → Libraries.
 
 ## License
 
